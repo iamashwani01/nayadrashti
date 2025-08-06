@@ -227,14 +227,14 @@ export const projectDetails = [
 
   {
   title: "Vehicle Counting Tool",
-  image: "/Images/vehicle-cover.png", // Placeholder cover image
+  image: "/Images/vehicle-cover.png", 
   images: [
     "/Images/vehicle-counting-1.jpeg",
     "/Images/vehicle-counting-2.jpeg",
     
    
   ],
-  video: "/Videos/vehicle-counting-demo.mp4", // Put the actual video file here
+  video: "/Videos/vehicle-counting-demo.mp4", 
   details: `
 This is an advanced Vehicle Counting Tool built using Python, OpenCV, and VLC media player integration. It is capable of detecting and counting moving vehicles from video streams or files in real-time using contour detection and region of interest logic.
 
@@ -275,10 +275,7 @@ This is an advanced Vehicle Counting Tool built using Python, OpenCV, and VLC me
       "Display real-time count and log data"
     ]
   },
-  tools: ["Python", "OpenCV", "VLC", "NumPy"],
-  github: "", // Add link if public
-  demo: "", // Add demo URL if hosted
-  inquiryFormLink: "https://yourwebsite.com/contact"
+ 
 },
 
 

@@ -11,7 +11,7 @@ import Industry from "./Pages/Industry/Industry";
 import Stories from "./Pages/Stories/Stories";
 import Clients from "./Pages/Clients/Clients";
 import Contact from "./Pages/Contact/Contact";
-import { scrollToSection } from "./utils/scrollToSection";
+import {scrollToSection} from "./utils/scrollToSection";
 import About from "./Pages/About/About";
 
 const App = () => {
@@ -21,7 +21,7 @@ const App = () => {
     const sectionId = sessionStorage.getItem("scrollTo");
     if (location.pathname === "/" && sectionId) {
       sessionStorage.removeItem("scrollTo");
-      setTimeout(() => scrollToSection(sectionId), 200); // adjust delay as needed
+      setTimeout(() => scrollToSection(sectionId), 200); 
     }
   }, [location]);
 
